@@ -1,7 +1,8 @@
 ### Hi, I'm Ian.
 
-I'm a student who likes building things, from iPhone apps to hardware I design in Fusion 360, 3D print and wire up
-myself.
+I'm a student who builds software and the things it runs on. Most of my time goes into iPhone apps written in
+SwiftUI, along with websites, the home server that hosts them, small tools for my own Linux setup, and electronics
+projects built around microcontrollers and parts I design and 3D print.
 
 ### iPhone apps
 
