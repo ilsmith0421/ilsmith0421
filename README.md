@@ -4,6 +4,8 @@ I'm a student who builds software and the things it runs on. Most of my time goe
 SwiftUI, along with websites, the home server that hosts them, small tools for my own Linux setup, and electronics
 projects built around microcontrollers and parts I design and 3D print.
 
+Portfolio and services: [madebyian.dev](https://madebyian.dev)
+
 ### iPhone apps
 
 These are written in SwiftUI. Their code is kept private, but here is what each one does.
